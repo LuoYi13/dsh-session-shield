@@ -1,0 +1,62 @@
+{
+  "name": "dsh-session-shield",
+  "version": "0.2.0",
+  "private": false,
+  "type": "module",
+  "description": "Session shield and repair for DeepSeek Harness: replaces forbidden words before the request leaves, washes a dead session log with the current word list, and probes long text to find the exact triggering fragment.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "session",
+    "shield",
+    "refusal",
+    "redaction"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LuoYi13/dsh-session-shield.git"
+  },
+  "homepage": "https://github.com/LuoYi13/dsh-session-shield#readme",
+  "bugs": {
+    "url": "https://github.com/LuoYi13/dsh-session-shield/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.3.0-0",
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "tools",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "3.19.0"
+  }
+}

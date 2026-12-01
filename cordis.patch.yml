@@ -1,0 +1,5 @@
+# 词表存在 ~/.dsh/word-shield/store.json，用设置页或 /shield 命令维护。
+- insert:
+    - id: word-shield
+      name: 'dsh-session-shield'
+      config: {}

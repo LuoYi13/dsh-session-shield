@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session Shield",
+    "description": "Stops forbidden words from killing a session, and repairs sessions that already died: matched words are replaced before the request leaves the harness, a broken session log can be washed with the current word list (with backup), and long text can be probed to find exactly which fragment triggers the refusal. Images are outside its scope."
+  }
+}

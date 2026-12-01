@@ -1,0 +1,12 @@
+# 装依赖时生成的，不进仓库
+node_modules/
+pnpm-lock.yaml
+
+# 编辑器和系统的杂物
+.DS_Store
+Thumbs.db
+*.log
+
+# 测试和备份残留
+*.bak-*
+*.tmp
